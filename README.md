@@ -1,12 +1,1 @@
-# MENTAL 1%
-
-Application mobile de développement personnel et de maîtrise de soi.
-
-## Objectif
-
-Construire progressivement un coach IA francophone avec parcours de 90 jours, défis quotidiens, progression, statistiques et entraînement au détachement, au silence, au sang-froid et au charisme.
-
-## Organisation Git
-
-- `main` : version stable
-- `develop` : intégration et développement
+## MENTAL 1%\nApplication mobile-first francophone de développement personnel.\n\nFonctions : tableau de bord, XP et 12 niveaux, défis, académie (détachement, silence, sang-froid, charisme), coach IA Gemini et statistiques.\n\nDéveloppement : npm install puis npm run dev.\nDéploiement Vercel : importer ce dépôt, utiliser Vite, build command npm run build, output dist. Ajouter GEMINI_API_KEY dans les variables d'environnement Vercel. Ne jamais exposer la clé dans le navigateur.\n\nNote : la progression est en mémoire de session ; la sauvegarde cloud sera ajoutée ensuite.
